@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";var t,n,r;function i(){return(i=e((()=>{t=`Desde\xA0`,n=`Próximo horario\xA0`,r={exports:{v0:{type:`variable`,annotations:{framerContractVersion:`1`}},v1:{type:`variable`,annotations:{framerContractVersion:`1`}},__FramerMetadata__:{type:`variable`}}}})))()}i();export{r as __FramerMetadata__,t as v0,n as v1};
